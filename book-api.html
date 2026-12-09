@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Project details for Book API, a REST API for books, authors and user collections.">
+    <title>Book API — Viljo Saukko</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-grid"></div>
+
+    <header class="navbar">
+        <nav class="nav-container">
+            <a href="index.html" class="logo">VS<span>.</span></a>
+            <button class="menu-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+            </button>
+            <div class="nav-links">
+                <a href="index.html#about">About</a>
+                <a href="index.html#skills">Skills</a>
+                <a href="index.html#projects">Projects</a>
+                <a href="index.html#education">Education</a>
+                <a href="index.html#contact" class="nav-contact">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="project-detail section">
+            <div class="project-detail-header reveal">
+                <nav class="project-breadcrumb" aria-label="Breadcrumb">
+                    <a href="index.html#projects">Projects</a>
+                    <span>/</span>
+                    <span aria-current="page">Book API</span>
+                </nav>
+                <p class="project-type">02 / Backend project</p>
+                <h1>Book API</h1>
+                <p>A REST API for managing books, authors and user collections with database persistence.</p>
+            </div>
+
+            <div class="project-detail-grid reveal">
+                <div class="project-visual api" aria-label="Illustration of an API running in a terminal">
+                    <div class="terminal">
+                        <div class="terminal-header">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                        <div class="terminal-body">
+                            <p><span class="green">$</span> npm run dev</p>
+                            <p class="muted">Starting server...</p>
+                            <p><span class="green">✓</span> API running on :3000</p>
+                            <p class="muted">GET /api/books</p>
+                            <p><span class="green">200</span> OK</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="project-detail-copy">
+                        <h2>Overview</h2>
+                        <p>Book API provides a REST interface for working with books, authors and user collections. Its data is persisted in a SQL database.</p>
+                    </div>
+                    <div class="project-detail-tech">
+                        <h2>Built with</h2>
+                        <div class="tags">
+                            <span>Node.js</span>
+                            <span>Express</span>
+                            <span>SQL</span>
+                            <span>REST</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="more-projects">
+                <h2>Explore more projects</h2>
+                <nav aria-label="Other projects">
+                    <a href="taskflow.html">Taskflow ↗</a>
+                    <a href="weatherly.html">Weatherly ↗</a>
+                    <a href="index.html#projects">All projects ↗</a>
+                </nav>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-inner">
+            <span>© <span id="year"></span> Viljo Saukko. All rights reserved.</span>
+            <span>Designed &amp; built with HTML, CSS &amp; JavaScript.</span>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

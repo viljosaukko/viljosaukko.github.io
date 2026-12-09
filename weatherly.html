@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Project details for Weatherly, a weather dashboard for current conditions and forecasts.">
+    <title>Weatherly — Viljo Saukko</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-grid"></div>
+
+    <header class="navbar">
+        <nav class="nav-container">
+            <a href="index.html" class="logo">VS<span>.</span></a>
+            <button class="menu-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+            </button>
+            <div class="nav-links">
+                <a href="index.html#about">About</a>
+                <a href="index.html#skills">Skills</a>
+                <a href="index.html#projects">Projects</a>
+                <a href="index.html#education">Education</a>
+                <a href="index.html#contact" class="nav-contact">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="project-detail section">
+            <div class="project-detail-header reveal">
+                <nav class="project-breadcrumb" aria-label="Breadcrumb">
+                    <a href="index.html#projects">Projects</a>
+                    <span>/</span>
+                    <span aria-current="page">Weatherly</span>
+                </nav>
+                <p class="project-type">03 / Personal project</p>
+                <h1>Weatherly</h1>
+                <p>A minimal weather dashboard that displays current conditions and forecasts through an API.</p>
+            </div>
+
+            <div class="project-detail-grid reveal">
+                <div class="project-visual weather" aria-label="Illustration of a weather dashboard">
+                    <div class="weather-card">
+                        <span class="weather-location">Helsinki, FI</span>
+                        <strong>18°</strong>
+                        <span class="weather-condition">Partly cloudy</span>
+                        <div class="weather-line"></div>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="project-detail-copy">
+                        <h2>Overview</h2>
+                        <p>Weatherly presents current weather conditions and forecasts in a minimal dashboard, using an API to retrieve weather information.</p>
+                    </div>
+                    <div class="project-detail-tech">
+                        <h2>Built with</h2>
+                        <div class="tags">
+                            <span>JavaScript</span>
+                            <span>API</span>
+                            <span>CSS</span>
+                            <span>Fetch</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="more-projects">
+                <h2>Explore more projects</h2>
+                <nav aria-label="Other projects">
+                    <a href="taskflow.html">Taskflow ↗</a>
+                    <a href="book-api.html">Book API ↗</a>
+                    <a href="index.html#projects">All projects ↗</a>
+                </nav>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-inner">
+            <span>© <span id="year"></span> Viljo Saukko. All rights reserved.</span>
+            <span>Designed &amp; built with HTML, CSS &amp; JavaScript.</span>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
