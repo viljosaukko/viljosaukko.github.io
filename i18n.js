@@ -19,7 +19,7 @@
             "nav.contact": "Contact",
             "nav.toggle": "Toggle navigation",
 
-            "hero.eyebrow": "Available for opportunities",
+            "hero.eyebrow": "Looking for internships and junior developer opportunities",
             "hero.description": "I build clean, practical and working software while continuously learning how to make it better.",
             "hero.viewWork": "View my work",
             "hero.getInTouch": "Get in touch",
@@ -57,11 +57,16 @@
             "projects.weatherly.text": "A minimal weather dashboard that displays current conditions and forecasts through an API.",
             "projects.weatherly.condition": "Partly cloudy",
 
-            "education.heading": "Education",
+            "education.heading": "Work & Education",
             "education.date": "2024 — Present",
             "education.title": "Vocational Qualification in Information and Communications Technology",
-            "education.institution": "OSAO — Oulu Vocational College",
+            "education.institution": "OSAO | Oulu Vocational College",
             "education.text": "Software development studies focused on programming, web development, problem solving and team work.",
+
+            "robiot.date": "2026 — Present",
+            "robiot.title": "On-the-job learning (training agreement)",
+            "robiot.institution": "Robiot, Oy Interfii Ltd.",
+            "robiot.text": "We're developing a library robot, a project that combines web and Android development with 3D modeling and printing.",
 
             "contact.eyebrow": "05 / Contact",
             "contact.title1": "Let's build something",
@@ -70,12 +75,16 @@
             "contact.resume": "Resume",
 
             "footer.rights": "All rights reserved.",
-            "footer.built": "Designed & built with HTML, CSS & JavaScript."
+            "footer.built": "Designed & built with HTML, CSS & JavaScript.",
+            "projects.construction.type": "Work in progress",
+            "projects.construction.title": "Under construction",
+            "projects.construction.text": "I'm still developing my portfolio. More projects are coming soon.",
+            "projects.construction.tag": "Coming soon",
         },
 
         fi: {
             "meta.title": "Viljo Saukko",
-            "meta.description": "Viljo Saukon portfolio. Ohjelmistokehityksen opiskelija, joka keskittyy käytännöllisten ja toimivien ratkaisujen tekemiseen.",
+            "meta.description": "Viljo Saukon portfolio. Ohjelmistokehitysopiskelij, joka keskittyy käytännöllisten ja toimivien ratkaisujen tekemiseen.",
             "switch.label": "Vaihda kieli (nyt suomi)",
 
             "nav.about": "Minusta",
@@ -85,7 +94,7 @@
             "nav.contact": "Ota yhteyttä",
             "nav.toggle": "Avaa tai sulje valikko",
 
-            "hero.eyebrow": "Vapaana uusille mahdollisuuksille",
+            "hero.eyebrow": "Etsin harjoittelu- ja työpaikkaa",
             "hero.description": "Rakennan siistiä, käytännöllistä ja toimivaa ohjelmistoa sekä opin jatkuvasti, miten sitä voisi parantaa.",
             "hero.viewWork": "Projektini",
             "hero.getInTouch": "Ota yhteyttä",
@@ -123,11 +132,16 @@
             "projects.weatherly.text": "Minimalistinen säänäkymä, joka näyttää nykyisen sään ja ennusteet rajapinnan kautta.",
             "projects.weatherly.condition": "Puolipilvistä",
 
-            "education.heading": "Koulutus",
-            "education.date": "2024 — nykyhetki",
+            "education.heading": "Työ ja Koulutus",
+            "education.date": "2024 — Nykyhetki",
             "education.title": "Tieto- ja viestintätekniikan perustutkinto",
             "education.institution": "OSAO",
             "education.text": "Ohjelmistokehityksen opinnot, joissa keskitytään ohjelmointiin, verkkokehitykseen, ongelmanratkaisuun ja tiimityöhön.",
+
+            "robiot.date": "2026 — Nykyhetki",
+            "robiot.title": "Työssäoppiminen (koulutussopimus)",
+            "robiot.institution": "Robiot, Oy Interfii Ltd.",
+            "robiot.text": "Kehitämme kirjastorobottia, jossa yhdistyvät web- ja Android-kehitys sekä 3D-mallinnus ja -tulostus.",
 
             "contact.eyebrow": "05 / Yhteystiedot",
             "contact.title1": "Rakennetaan jotain",
@@ -136,7 +150,11 @@
             "contact.resume": "Ansioluettelo",
 
             "footer.rights": "Kaikki oikeudet pidätetään.",
-            "footer.built": "Suunniteltu ja toteutettu HTML:llä, CSS:llä ja JavaScriptillä."
+            "footer.built": "Suunniteltu ja toteutettu HTML:llä, CSS:llä ja JavaScriptillä.",
+            "projects.construction.type": "Kesken",
+            "projects.construction.title": "Työn alla",
+            "projects.construction.text": "Kehitän portfoliotani vielä. Lisää projekteja tulossa pian.",
+            "projects.construction.tag": "Tulossa pian",
         }
     };
 
