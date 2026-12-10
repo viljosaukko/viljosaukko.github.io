@@ -1581,6 +1581,16 @@ footer {
         display: block;
     }
 
+    /* Center the language switch in the navbar on mobile */
+    .nav-container .lang-switch {
+        position: absolute;
+
+        left: 50%;
+        top: 50%;
+
+        transform: translate(-50%, -50%);
+    }
+
     .nav-links {
         position: absolute;
 
