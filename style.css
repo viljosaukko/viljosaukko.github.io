@@ -2051,3 +2051,46 @@ footer {
     bottom: 1.75rem;
     transform: rotate(0.7deg);
 }
+
+@media (max-width: 43.75em) {
+
+    /* HERO: don't force full screen height; card gets a smaller area */
+    .hero {
+        min-height: auto;
+        padding-top: 7rem;
+        padding-bottom: 2rem;
+        gap: 2.5rem;
+    }
+    .hero-meta { margin-top: 2.5rem; }
+    .hero-decoration { min-height: 16rem; }
+    .code-card { width: 100%; max-width: 24rem; }
+
+    /* PROJECTS: number, then image, then text */
+    .project { min-height: 0; }
+    .project-visual {
+        order: -1;
+        min-height: 0;
+        aspect-ratio: 16 / 10;
+    }
+
+    /* UNDER-CONSTRUCTION CARD: make room so text doesn't sit under the tape */
+    .project-construction {
+        padding: 5.5rem 1.25rem;
+        min-height: 0;
+    }
+
+    /* TIMELINE: dot and line on the left, text on the right */
+    .timeline-item {
+        grid-template-columns: 1.25rem 1fr;
+        gap: 0.5rem 1rem;
+    }
+    .timeline-line    { grid-column: 1; grid-row: 1 / span 2; }
+    .timeline-date    { grid-column: 2; grid-row: 1; }
+    .timeline-content { grid-column: 2; grid-row: 2; }
+
+    /* CONTACT: keep the email inside the screen */
+    .email-link {
+        font-size: 1rem;
+        overflow-wrap: anywhere;
+    }
+}
